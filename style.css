@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #ff4f9a, #ff7eb3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial;
+    overflow: hidden;
+}
+
+.box {
+    text-align: center;
+    color: white;
+}
+
+h1 {
+    font-size: 45px;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+button {
+    padding: 15px 35px;
+    margin: 15px;
+    border: none;
+    border-radius: 25px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#yesBtn {
+    background: #ff1493;
+    color: white;
+}
+
+#noBtn {
+    background: white;
+    color: #ff1493;
+}
